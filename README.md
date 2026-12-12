@@ -30,6 +30,7 @@ be missed. Some reasons can be wrong. Results are an AI estimate, not proof.
 
 ## Run the local rule checker
 pip install pandas streamlit
+
 python -m streamlit run app.py
 
 
