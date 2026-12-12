@@ -33,6 +33,3 @@ pip install pandas streamlit
 python -m streamlit run app.py
 
 
-
-## Team
-Ch. Suvan [add teammates here]
